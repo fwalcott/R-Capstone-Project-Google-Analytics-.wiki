@@ -206,7 +206,7 @@ mean(sleepDay[,5]) - mean(sleepDay[,4])
 Studies show that restricting waking time in bed can improve overall sleep by creating the association between being in bed and sleeping. https://www.wellandgood.com/fall-wellness-products-ulta-beauty/ 
 
 ```
-#Graph 2 TotalMinutes Asleep vs. Sedentary Minutes 
+#Graph 2 Total Minutes Asleep vs. Sedentary Minutes 
    
    (data = jointdataset, aes (x = TotalMinutesAsleep, y = SedentaryMinutes)) +
      geom_point() + stat_smooth(method = lm)
@@ -234,7 +234,7 @@ There is a positive correlation between Very Active Minutes and Calories Burned.
 There is a positive correlation between Total Steps and Daily Calories. 
 
 ```
-#Chart 5 VeryActiveMinutes vs SedentaryMinutes
+#Chart 5 Very Active Minutes vs Sedentary Minutes
    
    ggplot(data = dailyActivity, aes (x = VeryActiveMinutes, y = SedentaryMinutes)) +
      geom_point() + stat_smooth(method = lm)
