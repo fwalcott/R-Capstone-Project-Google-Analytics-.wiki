@@ -194,6 +194,7 @@ The Sleep Foundation recommends that the average adult get 7 to 9 hours of sleep
    geom_point() + stat_smooth(method = lm) + 
    labs(title = "Total Minutes Asleep vs Time in Bed") 
 ```
+![Total Minutes Asleep vs Time in Bed](https://github.com/fwalcott/R-Capstone-Project-Google-Analytics-/issues/1)
 
 There is a positive correlation between Total Time spent Asleep and Time In Bed.
 
@@ -212,6 +213,7 @@ Studies show that restricting waking time in bed can improve overall sleep by cr
      geom_point() + stat_smooth(method = lm)
    labs(title = "Total Minutes Asleep by Sedentary Minutes") 
 ```
+![Total Minutes Asleep vs Sedentary Minutes](https://github.com/fwalcott/R-Capstone-Project-Google-Analytics-/issues/6)
 
 There is a negative correlation between Sedentary Minutes and Total Minutes Asleep.  
 ```
@@ -221,7 +223,8 @@ There is a negative correlation between Sedentary Minutes and Total Minutes Asle
    geom_point() + stat_smooth(method = lm) +
    labs(title = "Very Active Minutes  by Calories Burned") 
 ```
-   
+![Very Active Minutes vs Calories Burned](https://github.com/fwalcott/R-Capstone-Project-Google-Analytics-/issues/2)   
+
 There is a positive correlation between Very Active Minutes and Calories Burned. 
  
 ```
@@ -231,6 +234,8 @@ There is a positive correlation between Very Active Minutes and Calories Burned.
     geom_point() + stat_smooth(method = lm) +
    labs(title = "Total steps Taken by Calories")
 ```
+![Total Steps vs Daily Calories](https://github.com/fwalcott/R-Capstone-Project-Google-Analytics-/issues/4)
+
 There is a positive correlation between Total Steps and Daily Calories. 
 
 ```
@@ -240,6 +245,7 @@ There is a positive correlation between Total Steps and Daily Calories.
      geom_point() + stat_smooth(method = lm)
    labs(title = "Very Active by Sedentary Minutes")            
 ```
+![Very Active Minutes vs Sedentary Minutes](https://github.com/fwalcott/R-Capstone-Project-Google-Analytics-/issues/1)
    
 There is a negative correlation between Very Active and Sedentary Minutes. 
 
@@ -252,4 +258,12 @@ The Bellabeat app should message its users to get out of bed if they have been l
 The Bellabeat app should have a notification when someone has been sitting too long. For example, if a user has been sitting for more than two hours, the app should give a message to stand up, do some stretches, walk around the room and go back to what the user was doing. However, even these simple actions can tremendously benefit over the long term. 
 
 The Bellabeat app should have a reminder when to exercise based on user preference and availability. It should be at least 20 to 30 minutes a day, five days a week, of vigorous activity. If the user wants to commit to doing more days, that amount of time could be decreased to 15 to 20 minutes of vigorous exercise 7 days a week.
-If they preferred vigorous exercise every other day, that would be 35 to 45 minutes of vital exercise every other day. Still, it should always add up to the upper end of 120 to 150 minutes a week to combat sedentary time. 
+If they preferred vigorous exercise every other day, that would be 35 to 45 minutes of vital exercise every other day. Still, it should always add up to the upper end of 120 to 150 minutes a week to combat sedentary time.  
+
+###Sources  
+
+https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/10000-steps/art-20317391 
+https://www.forbes.com/sites/brucelee/2021/01/01/new-who-guidelines-on-how-much-exercise-you-should-get/?sh=326f5fd87ad6 
+www.ncbi.nlm.nih.gov/pmc/articles/PMC7700832/ 
+https://www.sleepfoundation.org/how-sleep-works/how-much-sleep-do-we-really-need 
+https://www.wellandgood.com/fall-wellness-products-ulta-beauty/ 
